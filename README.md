@@ -9,6 +9,9 @@ This repository is a snapshot of the project for showing how it works. It is **n
 no API keys, accounts, passwords or user data are included, and you need your own subscriptions for real
 generation.
 
+> The live site is open: no account and no password, except for the owner's admin area. The code in this snapshot
+> predates that change and still has a shared-password login for visitors.
+
 ## Watch
 
 All videos here were generated with AI. All characters and stories are fictional.
@@ -36,7 +39,8 @@ Classic streaming offers a fixed catalogue. AIKONIC makes the film for the viewe
 
 ## The viewer's journey
 
-1. **Password wall.** The site is private; a visitor signs in with a shared password.
+1. **Open access.** No account and no password: whoever has the link can watch and, while generation is on,
+   create films.
 2. **Home.** An idea box. "Surprise me" asks Claude for a fresh, original idea if the visitor has none.
 3. **Wizard** (`/new`), four steps:
    - idea
@@ -49,9 +53,9 @@ Classic streaming offers a fixed catalogue. AIKONIC makes the film for the viewe
    - then the film starts, and new shots are appended while it plays. If playback reaches the end of what exists,
      the player says the next sequence is being generated and continues by itself.
    - Subtitles can be switched on or off, and the film can be shared. There is no download button.
-5. **Lobby** (`/lobby`): generated films and library trailers, for everyone who is signed in.
+5. **Lobby** (`/lobby`): generated films and library trailers, for everyone.
 
-Other pages: `/monetising` (business ideas, a concept page), `/privacy`, and `/admin` (a separate password; queue,
+Other pages: `/monetising` (business ideas, a concept page), `/privacy`, and `/admin` (password protected; queue,
 credits, logs, pause and retry).
 
 ## The generation pipeline
@@ -62,6 +66,7 @@ One film is one `episode`. It is processed by a job runner inside the server pro
 
 `POST /api/episodes` checks the creation limits (per browser, per hour, per day), the daily credit budget and the
 queue size, then stores the episode as `QUEUED`. One film is generated at a time; a few more wait in line.
+While the owner has generation paused, new requests are refused with a message instead of being queued.
 
 ### 1. Screenplay (one language-model call)
 
@@ -174,7 +179,7 @@ served directly.
 
 | Route | Purpose |
 | --- | --- |
-| `POST /api/auth/login`, `GET /api/auth/me` | visitor session |
+| `GET /api/auth/me` | anonymous visitor session |
 | `GET /api/config`, `GET /api/create-quota` | options and limits |
 | `POST /api/episodes`, `GET /api/episodes/:id` | create a film, read its state |
 | `GET /api/episodes/:id/events`, `GET /api/events` | live updates (SSE) |
@@ -186,8 +191,9 @@ served directly.
 
 ## Security and limits
 
-- Every route needs a session unless it is on a short public list; the admin area has its own password and session.
-- Login attempts are rate limited; unknown `Host` headers are refused; security headers on every response; search
+- Visitors get an anonymous session automatically (used for the per-browser limits); only the admin area asks for a
+  password and has its own session.
+- Admin login attempts are rate limited; unknown `Host` headers are refused; security headers on every response; search
   engines are told not to index.
 - Secrets live only in `.env`, which is not in this repository.
 - Default limits: 3 new films per browser per hour, 6 per hour and 20 per day in total, a queue of 3, 5,000 credits
