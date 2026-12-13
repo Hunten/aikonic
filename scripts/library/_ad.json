@@ -1,0 +1,9 @@
+{
+  "slug": "_ad",
+  "kind": "ad",
+  "source": "media/your-ad-here-16x9.mp4",
+  "texts": {
+    "en": { "title": "YOUR AD HERE", "meta": "Waiting loop · 20 s", "episode": "Waiting loop", "synopsis": "Plays after the intro while a film is being made (16:9)." },
+    "ro": { "title": "YOUR AD HERE", "meta": "Buclă de așteptare · 20 s", "episode": "Buclă de așteptare", "synopsis": "Rulează după intro cât timp se face un film (16:9)." }
+  }
+}

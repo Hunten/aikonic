@@ -1,0 +1,313 @@
+{
+  "duration_api_ms": 132850,
+  "stop_reason": "tool_use",
+  "session_id": "00000000-0000-4000-8000-000000000000",
+  "total_cost_usd": 0,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 10276,
+    "cache_read_input_tokens": 8355,
+    "output_tokens": 7978,
+    "output_tokens_details": {
+      "thinking_tokens": 943
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8355,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 113,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 8355,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8355
+        },
+        "type": "message"
+      },
+      {
+        "input_tokens": 9937,
+        "output_tokens": 6337,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "advisor_message",
+        "model": "claude-fable-5-2"
+      },
+      {
+        "input_tokens": 2,
+        "output_tokens": 7865,
+        "cache_read_input_tokens": 8355,
+        "cache_creation_input_tokens": 1921,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1921,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 4,
+      "outputTokens": 7978,
+      "cacheReadInputTokens": 8355,
+      "cacheCreationInputTokens": 10276,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 943,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 8355,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-fable-5-2": {
+      "inputTokens": 9937,
+      "outputTokens": 6337,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-fable-5-2",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"shots\": [{\"kind\": \"silent\", \"durationSec\": 8, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\", \"c2\", \"c3\"], \"startFramePrompt\": \"Wide 32mm shot of a moonlit museum sculpture gallery at night. Centre frame: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes wide open with tears running down his cheeks, wearing a navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and a sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, sits rigidly on a folding chair in three-quarter view, holding a small eye-drop bottle raised in his left hand. Far left, beside a tall arched window: a life-size white marble statue of a muscular young athlete with curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised mid-gesture, on a low square grey stone plinth. Back wall, left of centre: a white marble bust of an old bearded philosopher with a long curly carved beard, deep-set blank eyes, stern furrowed brow, small crack across his left cheek, on a tall narrow black wooden pedestal with a small brass plaque. Right side: small wooden guard desk with a brass desk lamp glowing amber and a thermos. Checkerboard marble floor, deep museum-green walls, soft blue moonlight through the arched window, low green exit-sign glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, slight halation on practical lights, cool marble whites and slate blues cut by warm amber.\", \"videoMotionPrompt\": \"Static wide camera. Ionel, the 64-year-old guard with grey walrus moustache in an oversized navy uniform, flashlight in his right hand, stares hard at the statue, tears rolling, then tilts his head back and squeezes one eye drop from the bottle in his left hand into his eye, blinking hard. The marble athlete statue and the marble philosopher bust remain perfectly motionless, frozen like stone; only Ionel moves. Moonlight steady, lamp glows amber. Cinematic live action, 35mm film look, gentle grain.\", \"dialogue\": [], \"musicCue\": {\"mood\": \"suspans comic, pizzicato tensionat\", \"intensity\": 0.4}, \"sfxCue\": \"Picătură de colir, clipire umedă\"}, {\"kind\": \"silent\", \"durationSec\": 8, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\", \"c2\", \"c3\"], \"startFramePrompt\": \"Same wide 32mm shot of the moonlit museum gallery. Centre: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes, navy-blue security guard uniform a size too big with a faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, frozen on his folding chair with the eye-drop bottle in his left hand, eyes snapping wide in shock. The life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic) on its low square grey stone plinth now stands one metre closer to him, away from the arched window, its raised marble arm now pointing straight at the small wooden desk on the right with the brass lamp and thermos. The white marble bust of an old bearded philosopher with a long curly beard and a crack across his left cheek stays on its tall black wooden pedestal at the back wall. Checkerboard marble floor, deep green walls, soft blue moonlight through the tall arched window on the left, green exit glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on the lamp.\", \"videoMotionPrompt\": \"Static wide camera. Ionel slowly leans forward on his chair, eyebrows rising, moustache twitching, flashlight in his right hand lifting slightly toward the statue. The marble athlete statue and the marble philosopher bust remain completely frozen and motionless like stone. Slow subtle push-in. Cinematic live action, 35mm film look, moonlit blues and amber lamp.\", \"dialogue\": [], \"sfxCue\": \"Un scârțâit sec de scaun pliant\"}, {\"kind\": \"dialogue\", \"durationSec\": 8, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\"], \"startFramePrompt\": \"Medium close-up, 40mm, three-quarter view of Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes wide open, wet tear tracks on his cheeks, navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and a sagging black tie, worn brass wristwatch visible on his left wrist resting on his knee, chunky black flashlight held upright in his right hand at chest level, away from his face. Mouth clearly visible. Background: soft out-of-focus museum-green wall and blue moonlight from a tall arched window, a warm amber glint of a brass desk lamp. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, slight halation.\", \"videoMotionPrompt\": \"Ionel speaks to himself with deadly seriousness, not blinking, jaw set, moustache moving as he talks, eyes fixed off-camera to the left. Very slow push-in on his face. Flashlight stays in his right hand below his chin. Cinematic live action, 35mm film look, moonlit blue with amber rim.\", \"dialogue\": [{\"characterId\": \"c1\", \"line\": \"Treizeci de ani n-am prins nimic. În seara asta, da.\", \"tone\": \"grav, în șoaptă, hotărât ca un general\"}]}, {\"kind\": \"silent\", \"durationSec\": 8, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\"], \"startFramePrompt\": \"Extreme close-up, 85mm, on the bloodshot watery eyes of Ionel, a Romanian man of 64 with heavy grey eyebrows, droopy grey walrus moustache at the bottom of frame, round tired face, eyes forced wide open, trembling, tears welling. Edge of a navy-blue security guard uniform collar. Cool blue moonlight on one side of his face, warm amber lamplight on the other. Cinematic live action, 35mm film look, 16:9, very shallow depth of field, gentle grain.\", \"videoMotionPrompt\": \"Ionel fights a huge yawn: his nostrils flare, eyebrows strain upward, eyes water and quiver, then the yawn wins, his mouth stretches open below and both eyes squeeze fully shut. Camera static, tight. Cinematic live action, 35mm film look.\", \"dialogue\": [], \"sfxCue\": \"Un căscat lung, înghițit cu disperare\"}, {\"kind\": \"silent\", \"durationSec\": 4, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\", \"c2\", \"c3\"], \"startFramePrompt\": \"Same wide 32mm shot of the moonlit museum gallery. Centre: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes wide open, navy-blue security guard uniform a size too big with a faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, on his folding chair, turned toward the right. On the right, right beside his small wooden desk with a glowing brass lamp and thermos: the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised) on its low square grey stone plinth, and next to it the white marble bust of an old bearded philosopher with long curly beard, stern brow and crack on his left cheek on its tall narrow black wooden pedestal with brass plaque. The spot by the tall arched window on the left and the back wall are now empty. Checkerboard marble floor, deep green walls, soft blue moonlight, green exit glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on lamp.\", \"videoMotionPrompt\": \"Static wide camera. Ionel stares at the statues beside his desk, then lifts his left wrist and looks down at his brass wristwatch as it beeps. The marble athlete statue and the marble philosopher bust remain perfectly frozen and motionless like stone; only Ionel moves. Cinematic live action, 35mm film look.\", \"dialogue\": [], \"sfxCue\": \"Bip-bip subțire de ceas: 00:00\"}, {\"kind\": \"silent\", \"durationSec\": 4, \"sceneLocation\": \"Biroul paznicului, în galerie\", \"characters\": [\"c1\"], \"startFramePrompt\": \"Close shot, 40mm, of a small wooden guard desk lit by a warm brass desk lamp: a small paper desk calendar with one date circled in thick red marker and the handwritten words 'ULTIMA TURĂ' in large letters, beside it an old smartphone face-up with its lock screen showing 00:00 and no notifications, a dented thermos. In soft focus behind: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, navy-blue oversized security guard uniform with faded 'PAZĂ' patch, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, looking down at the desk. Cool blue moonlight edges, deep green wall. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on lamp.\", \"videoMotionPrompt\": \"Focus slowly racks from the red-circled calendar and the silent phone to Ionel's face; his left thumb taps the phone screen once, nothing appears, and his droopy grey moustache sags a little as his eyes lower. Camera nearly static. Cinematic live action, 35mm film look, warm amber and cool blue.\", \"dialogue\": [], \"musicCue\": {\"mood\": \"melancolie discretă, un pian singur\", \"intensity\": 0.3}}, {\"kind\": \"dialogue\", \"durationSec\": 4, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\"], \"startFramePrompt\": \"Medium shot, 40mm, three-quarter view of Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes held defiantly wide, navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and sagging black tie, standing stiffly, leaning on a dented thermos held low on the desk with his left hand, worn brass wristwatch visible on that wrist, chunky black flashlight in his right hand pointed down at his side. Face and mouth clear and unobstructed. Background: deep museum-green wall, soft blue moonlight, warm amber brass desk lamp glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, slight halation.\", \"videoMotionPrompt\": \"Ionel raises his chin and addresses the statues off-camera to his right with solemn defiance, not blinking, moustache bristling as he speaks; he leans his weight on the thermos. Slow push-in. Cinematic live action, 35mm film look.\", \"dialogue\": [{\"characterId\": \"c1\", \"line\": \"Dacă vreți ceva, mișcați-vă în fața mea.\", \"tone\": \"solemn, provocator, cu o umbră de singurătate\"}]}, {\"kind\": \"silent\", \"durationSec\": 4, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\", \"c2\", \"c3\"], \"startFramePrompt\": \"Medium-wide 32mm shot by the small wooden guard desk on the right of the moonlit gallery: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, bloodshot eyes wide, navy-blue oversized security guard uniform with faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, faces the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised, low square grey stone plinth) and the white marble bust of an old bearded philosopher with long curly beard and a crack on his left cheek on a tall narrow black wooden pedestal with brass plaque. Brass lamp glowing amber, thermos, checkerboard marble floor, blue moonlight from a tall arched window on the left, green walls. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain.\", \"videoMotionPrompt\": \"Silent standoff. The marble statues stay perfectly frozen and motionless. Ionel's nose twitches, he wrinkles his face, holds it, then explodes in a huge sneeze, head jerking forward and eyes slamming shut. Camera static. Cinematic live action, 35mm film look.\", \"dialogue\": [], \"sfxCue\": \"Strănut uriaș care răsună în galerie\"}, {\"kind\": \"silent\", \"durationSec\": 4, \"sceneLocation\": \"Biroul paznicului, în galerie\", \"characters\": [\"c1\", \"c2\", \"c3\"], \"startFramePrompt\": \"Medium shot, 40mm, at the small wooden guard desk: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, navy-blue oversized security guard uniform with faded 'PAZĂ' patch, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, eyes just opened, stunned. Right in front of his face the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, on its low square grey stone plinth) holds out in both marble hands a small round cake with a single lit candle; the white marble bust of an old bearded philosopher with long curly beard and a crack on his left cheek, on its tall narrow black wooden pedestal, leans in close beside it. On the desk by the brass lamp and thermos: a small card with clumsy chiselled capital letters 'MULȚUMIM, IONEL'. Warm candlelight on the marble faces, blue moonlight behind, green walls. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on the candle flame.\", \"videoMotionPrompt\": \"Only the candle flame flickers, casting dancing warm light on the marble. The athlete statue and the philosopher bust remain perfectly frozen and motionless like stone. Ionel stays still, mouth slightly open, eyes moving from the cake to the card. Very slow push-in. Cinematic live action, 35mm film look.\", \"dialogue\": [], \"musicCue\": {\"mood\": \"căldură, coarde blânde, emoție\", \"intensity\": 0.6}}, {\"kind\": \"silent\", \"durationSec\": 4, \"sceneLocation\": \"Biroul paznicului, în galerie\", \"characters\": [\"c1\"], \"startFramePrompt\": \"Close-up, 85mm, of Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, eyes brimming with fresh tears, navy-blue security guard uniform collar with sagging black tie, lit by the warm glow of a single lit candle on a small cake in the soft-focus foreground; cool blue moonlight behind him. Cinematic live action, 35mm film look, 16:9, very shallow depth of field, gentle grain, halation on the flame.\", \"videoMotionPrompt\": \"Ionel's chin trembles, then he slowly and deliberately closes his eyes, a small smile lifting his moustache, and gently blows; the candle flame bends and goes out, a thin curl of smoke rising. Camera static. Cinematic live action, 35mm film look.\", \"dialogue\": [], \"sfxCue\": \"Suflare ușoară, flacăra se stinge\"}, {\"kind\": \"silent\", \"durationSec\": 4, \"sceneLocation\": \"Galeria de sculptură a muzeului, noaptea\", \"characters\": [\"c1\", \"c2\", \"c3\"], \"startFramePrompt\": \"Same wide 32mm shot as the opening of the moonlit museum gallery. Centre: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, eyes open and wet, gentle smile, navy-blue security guard uniform a size too big with a faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, sitting on his folding chair wearing a small red-and-gold paper party hat. Far left beside the tall arched window: the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised mid-gesture) back on its low square grey stone plinth. Back wall left of centre: the white marble bust of an old bearded philosopher with a long curly beard, stern brow and crack on his left cheek on its tall narrow black wooden pedestal with brass plaque, an identical tiny red-and-gold paper party hat sitting crooked on its marble head. Right: small wooden desk with glowing brass lamp, thermos, and the small cake with a blown-out candle. Checkerboard marble floor, deep green walls, soft blue moonlight, green exit glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on lamp.\", \"videoMotionPrompt\": \"Static wide camera. Ionel raises the flashlight in his right hand and slowly sweeps the warm amber beam across the gallery, over the athlete statue and the hatted bust, then lowers it, faces the statues and, smiling, blinks slowly and deliberately once. The marble athlete statue and the marble philosopher bust remain perfectly frozen and motionless like stone. Gentle slow pull-back. Cinematic live action, 35mm film look.\", \"dialogue\": [], \"musicCue\": {\"mood\": \"final cald, împăcat\", \"intensity\": 0.5}}], \"continuity\": \"Episodul s-a încheiat (60 s). Noapte, galerie luminată de luna albastră prin fereastra arcuită din stânga, lampa de alamă caldă pe biroul din dreapta. Ionel (c1) stă pe scaunul pliant în centru, în uniforma bleumarin prea mare, cu ceasul de alamă pe încheietura stângă și lanterna în mâna dreaptă, cu o pălărie de petrecere din hârtie roșu cu auriu pe cap; zâmbește, împăcat. Atletul (c2) este din nou pe soclu lângă fereastră, încremenit. Bustul filozofului (c3) e pe piedestalul negru lângă peretele din fund, cu o pălărie de petrecere identică, mică, pusă strâmb. Pe birou: tortul cu lumânarea stinsă, termosul, calendarul cu „ULTIMA TURĂ” și cartonașul „MULȚUMIM, IONEL”.\"}",
+  "structured_output": {
+    "shots": [
+      {
+        "kind": "silent",
+        "durationSec": 8,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "startFramePrompt": "Wide 32mm shot of a moonlit museum sculpture gallery at night. Centre frame: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes wide open with tears running down his cheeks, wearing a navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and a sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, sits rigidly on a folding chair in three-quarter view, holding a small eye-drop bottle raised in his left hand. Far left, beside a tall arched window: a life-size white marble statue of a muscular young athlete with curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised mid-gesture, on a low square grey stone plinth. Back wall, left of centre: a white marble bust of an old bearded philosopher with a long curly carved beard, deep-set blank eyes, stern furrowed brow, small crack across his left cheek, on a tall narrow black wooden pedestal with a small brass plaque. Right side: small wooden guard desk with a brass desk lamp glowing amber and a thermos. Checkerboard marble floor, deep museum-green walls, soft blue moonlight through the arched window, low green exit-sign glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, slight halation on practical lights, cool marble whites and slate blues cut by warm amber.",
+        "videoMotionPrompt": "Static wide camera. Ionel, the 64-year-old guard with grey walrus moustache in an oversized navy uniform, flashlight in his right hand, stares hard at the statue, tears rolling, then tilts his head back and squeezes one eye drop from the bottle in his left hand into his eye, blinking hard. The marble athlete statue and the marble philosopher bust remain perfectly motionless, frozen like stone; only Ionel moves. Moonlight steady, lamp glows amber. Cinematic live action, 35mm film look, gentle grain.",
+        "dialogue": [],
+        "musicCue": {
+          "mood": "suspans comic, pizzicato tensionat",
+          "intensity": 0.4
+        },
+        "sfxCue": "Picătură de colir, clipire umedă"
+      },
+      {
+        "kind": "silent",
+        "durationSec": 8,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "startFramePrompt": "Same wide 32mm shot of the moonlit museum gallery. Centre: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes, navy-blue security guard uniform a size too big with a faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, frozen on his folding chair with the eye-drop bottle in his left hand, eyes snapping wide in shock. The life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic) on its low square grey stone plinth now stands one metre closer to him, away from the arched window, its raised marble arm now pointing straight at the small wooden desk on the right with the brass lamp and thermos. The white marble bust of an old bearded philosopher with a long curly beard and a crack across his left cheek stays on its tall black wooden pedestal at the back wall. Checkerboard marble floor, deep green walls, soft blue moonlight through the tall arched window on the left, green exit glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on the lamp.",
+        "videoMotionPrompt": "Static wide camera. Ionel slowly leans forward on his chair, eyebrows rising, moustache twitching, flashlight in his right hand lifting slightly toward the statue. The marble athlete statue and the marble philosopher bust remain completely frozen and motionless like stone. Slow subtle push-in. Cinematic live action, 35mm film look, moonlit blues and amber lamp.",
+        "dialogue": [],
+        "sfxCue": "Un scârțâit sec de scaun pliant"
+      },
+      {
+        "kind": "dialogue",
+        "durationSec": 8,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1"
+        ],
+        "startFramePrompt": "Medium close-up, 40mm, three-quarter view of Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes wide open, wet tear tracks on his cheeks, navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and a sagging black tie, worn brass wristwatch visible on his left wrist resting on his knee, chunky black flashlight held upright in his right hand at chest level, away from his face. Mouth clearly visible. Background: soft out-of-focus museum-green wall and blue moonlight from a tall arched window, a warm amber glint of a brass desk lamp. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, slight halation.",
+        "videoMotionPrompt": "Ionel speaks to himself with deadly seriousness, not blinking, jaw set, moustache moving as he talks, eyes fixed off-camera to the left. Very slow push-in on his face. Flashlight stays in his right hand below his chin. Cinematic live action, 35mm film look, moonlit blue with amber rim.",
+        "dialogue": [
+          {
+            "characterId": "c1",
+            "line": "Treizeci de ani n-am prins nimic. În seara asta, da.",
+            "tone": "grav, în șoaptă, hotărât ca un general"
+          }
+        ]
+      },
+      {
+        "kind": "silent",
+        "durationSec": 8,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1"
+        ],
+        "startFramePrompt": "Extreme close-up, 85mm, on the bloodshot watery eyes of Ionel, a Romanian man of 64 with heavy grey eyebrows, droopy grey walrus moustache at the bottom of frame, round tired face, eyes forced wide open, trembling, tears welling. Edge of a navy-blue security guard uniform collar. Cool blue moonlight on one side of his face, warm amber lamplight on the other. Cinematic live action, 35mm film look, 16:9, very shallow depth of field, gentle grain.",
+        "videoMotionPrompt": "Ionel fights a huge yawn: his nostrils flare, eyebrows strain upward, eyes water and quiver, then the yawn wins, his mouth stretches open below and both eyes squeeze fully shut. Camera static, tight. Cinematic live action, 35mm film look.",
+        "dialogue": [],
+        "sfxCue": "Un căscat lung, înghițit cu disperare"
+      },
+      {
+        "kind": "silent",
+        "durationSec": 4,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "startFramePrompt": "Same wide 32mm shot of the moonlit museum gallery. Centre: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes wide open, navy-blue security guard uniform a size too big with a faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, on his folding chair, turned toward the right. On the right, right beside his small wooden desk with a glowing brass lamp and thermos: the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised) on its low square grey stone plinth, and next to it the white marble bust of an old bearded philosopher with long curly beard, stern brow and crack on his left cheek on its tall narrow black wooden pedestal with brass plaque. The spot by the tall arched window on the left and the back wall are now empty. Checkerboard marble floor, deep green walls, soft blue moonlight, green exit glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on lamp.",
+        "videoMotionPrompt": "Static wide camera. Ionel stares at the statues beside his desk, then lifts his left wrist and looks down at his brass wristwatch as it beeps. The marble athlete statue and the marble philosopher bust remain perfectly frozen and motionless like stone; only Ionel moves. Cinematic live action, 35mm film look.",
+        "dialogue": [],
+        "sfxCue": "Bip-bip subțire de ceas: 00:00"
+      },
+      {
+        "kind": "silent",
+        "durationSec": 4,
+        "sceneLocation": "Biroul paznicului, în galerie",
+        "characters": [
+          "c1"
+        ],
+        "startFramePrompt": "Close shot, 40mm, of a small wooden guard desk lit by a warm brass desk lamp: a small paper desk calendar with one date circled in thick red marker and the handwritten words 'ULTIMA TURĂ' in large letters, beside it an old smartphone face-up with its lock screen showing 00:00 and no notifications, a dented thermos. In soft focus behind: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, navy-blue oversized security guard uniform with faded 'PAZĂ' patch, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, looking down at the desk. Cool blue moonlight edges, deep green wall. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on lamp.",
+        "videoMotionPrompt": "Focus slowly racks from the red-circled calendar and the silent phone to Ionel's face; his left thumb taps the phone screen once, nothing appears, and his droopy grey moustache sags a little as his eyes lower. Camera nearly static. Cinematic live action, 35mm film look, warm amber and cool blue.",
+        "dialogue": [],
+        "musicCue": {
+          "mood": "melancolie discretă, un pian singur",
+          "intensity": 0.3
+        }
+      },
+      {
+        "kind": "dialogue",
+        "durationSec": 4,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1"
+        ],
+        "startFramePrompt": "Medium shot, 40mm, three-quarter view of Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes held defiantly wide, navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and sagging black tie, standing stiffly, leaning on a dented thermos held low on the desk with his left hand, worn brass wristwatch visible on that wrist, chunky black flashlight in his right hand pointed down at his side. Face and mouth clear and unobstructed. Background: deep museum-green wall, soft blue moonlight, warm amber brass desk lamp glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, slight halation.",
+        "videoMotionPrompt": "Ionel raises his chin and addresses the statues off-camera to his right with solemn defiance, not blinking, moustache bristling as he speaks; he leans his weight on the thermos. Slow push-in. Cinematic live action, 35mm film look.",
+        "dialogue": [
+          {
+            "characterId": "c1",
+            "line": "Dacă vreți ceva, mișcați-vă în fața mea.",
+            "tone": "solemn, provocator, cu o umbră de singurătate"
+          }
+        ]
+      },
+      {
+        "kind": "silent",
+        "durationSec": 4,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "startFramePrompt": "Medium-wide 32mm shot by the small wooden guard desk on the right of the moonlit gallery: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, bloodshot eyes wide, navy-blue oversized security guard uniform with faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, faces the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised, low square grey stone plinth) and the white marble bust of an old bearded philosopher with long curly beard and a crack on his left cheek on a tall narrow black wooden pedestal with brass plaque. Brass lamp glowing amber, thermos, checkerboard marble floor, blue moonlight from a tall arched window on the left, green walls. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain.",
+        "videoMotionPrompt": "Silent standoff. The marble statues stay perfectly frozen and motionless. Ionel's nose twitches, he wrinkles his face, holds it, then explodes in a huge sneeze, head jerking forward and eyes slamming shut. Camera static. Cinematic live action, 35mm film look.",
+        "dialogue": [],
+        "sfxCue": "Strănut uriaș care răsună în galerie"
+      },
+      {
+        "kind": "silent",
+        "durationSec": 4,
+        "sceneLocation": "Biroul paznicului, în galerie",
+        "characters": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "startFramePrompt": "Medium shot, 40mm, at the small wooden guard desk: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, navy-blue oversized security guard uniform with faded 'PAZĂ' patch, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, eyes just opened, stunned. Right in front of his face the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, on its low square grey stone plinth) holds out in both marble hands a small round cake with a single lit candle; the white marble bust of an old bearded philosopher with long curly beard and a crack on his left cheek, on its tall narrow black wooden pedestal, leans in close beside it. On the desk by the brass lamp and thermos: a small card with clumsy chiselled capital letters 'MULȚUMIM, IONEL'. Warm candlelight on the marble faces, blue moonlight behind, green walls. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on the candle flame.",
+        "videoMotionPrompt": "Only the candle flame flickers, casting dancing warm light on the marble. The athlete statue and the philosopher bust remain perfectly frozen and motionless like stone. Ionel stays still, mouth slightly open, eyes moving from the cake to the card. Very slow push-in. Cinematic live action, 35mm film look.",
+        "dialogue": [],
+        "musicCue": {
+          "mood": "căldură, coarde blânde, emoție",
+          "intensity": 0.6
+        }
+      },
+      {
+        "kind": "silent",
+        "durationSec": 4,
+        "sceneLocation": "Biroul paznicului, în galerie",
+        "characters": [
+          "c1"
+        ],
+        "startFramePrompt": "Close-up, 85mm, of Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with grey horseshoe of hair, eyes brimming with fresh tears, navy-blue security guard uniform collar with sagging black tie, lit by the warm glow of a single lit candle on a small cake in the soft-focus foreground; cool blue moonlight behind him. Cinematic live action, 35mm film look, 16:9, very shallow depth of field, gentle grain, halation on the flame.",
+        "videoMotionPrompt": "Ionel's chin trembles, then he slowly and deliberately closes his eyes, a small smile lifting his moustache, and gently blows; the candle flame bends and goes out, a thin curl of smoke rising. Camera static. Cinematic live action, 35mm film look.",
+        "dialogue": [],
+        "sfxCue": "Suflare ușoară, flacăra se stinge"
+      },
+      {
+        "kind": "silent",
+        "durationSec": 4,
+        "sceneLocation": "Galeria de sculptură a muzeului, noaptea",
+        "characters": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "startFramePrompt": "Same wide 32mm shot as the opening of the moonlit museum gallery. Centre: Ionel, a Romanian man of 64 with a round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, eyes open and wet, gentle smile, navy-blue security guard uniform a size too big with a faded 'PAZĂ' patch and sagging black tie, worn brass wristwatch on his left wrist, chunky black flashlight in his right hand, sitting on his folding chair wearing a small red-and-gold paper party hat. Far left beside the tall arched window: the life-size white marble athlete statue (curly carved hair, blank serene face, chipped nose, carved knee-length tunic, one arm raised mid-gesture) back on its low square grey stone plinth. Back wall left of centre: the white marble bust of an old bearded philosopher with a long curly beard, stern brow and crack on his left cheek on its tall narrow black wooden pedestal with brass plaque, an identical tiny red-and-gold paper party hat sitting crooked on its marble head. Right: small wooden desk with glowing brass lamp, thermos, and the small cake with a blown-out candle. Checkerboard marble floor, deep green walls, soft blue moonlight, green exit glow. Cinematic live action, 35mm film look, 16:9, shallow depth of field, gentle grain, halation on lamp.",
+        "videoMotionPrompt": "Static wide camera. Ionel raises the flashlight in his right hand and slowly sweeps the warm amber beam across the gallery, over the athlete statue and the hatted bust, then lowers it, faces the statues and, smiling, blinks slowly and deliberately once. The marble athlete statue and the marble philosopher bust remain perfectly frozen and motionless like stone. Gentle slow pull-back. Cinematic live action, 35mm film look.",
+        "dialogue": [],
+        "musicCue": {
+          "mood": "final cald, împăcat",
+          "intensity": 0.5
+        }
+      }
+    ],
+    "continuity": "Episodul s-a încheiat (60 s). Noapte, galerie luminată de luna albastră prin fereastra arcuită din stânga, lampa de alamă caldă pe biroul din dreapta. Ionel (c1) stă pe scaunul pliant în centru, în uniforma bleumarin prea mare, cu ceasul de alamă pe încheietura stângă și lanterna în mâna dreaptă, cu o pălărie de petrecere din hârtie roșu cu auriu pe cap; zâmbește, împăcat. Atletul (c2) este din nou pe soclu lângă fereastră, încremenit. Bustul filozofului (c3) e pe piedestalul negru lângă peretele din fund, cu o pălărie de petrecere identică, mică, pusă strâmb. Pe birou: tortul cu lumânarea stinsă, termosul, calendarul cu „ULTIMA TURĂ” și cartonașul „MULȚUMIM, IONEL”."
+  },
+  "ttft_ms": 2201,
+  "type": "result",
+  "duration_ms": 133098,
+  "uuid": "00000000-0000-4000-8000-000000000000",
+  "ttft_stream_ms": 976,
+  "time_to_request_ms": 247,
+  "first_content_frame_ms": 976,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2099-01-01T00:00:00.000Z"
+}

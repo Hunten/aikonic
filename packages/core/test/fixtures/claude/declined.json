@@ -1,0 +1,34 @@
+{
+  "type": "result",
+  "subtype": "success",
+  "is_error": false,
+  "duration_ms": 21000,
+  "num_turns": 1,
+  "result": "",
+  "session_id": "00000000-0000-0000-0000-000000000000",
+  "total_cost_usd": 0.1,
+  "usage": {
+    "input_tokens": 9,
+    "cache_creation_input_tokens": 6464,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 80
+  },
+  "structured_output": {
+    "declined": true,
+    "crisis": false,
+    "message": "This asks for a real living person; I can write an original character instead.",
+    "title": "",
+    "logline": "",
+    "skeletonId": "",
+    "styleBible": {
+      "palette": "",
+      "lenses": "",
+      "lighting": "",
+      "rules": []
+    },
+    "characters": [],
+    "outline": [],
+    "premise": "",
+    "shots": []
+  }
+}

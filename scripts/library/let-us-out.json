@@ -1,0 +1,31 @@
+{
+  "slug": "let-us-out",
+  "kind": "trailer",
+  "source": "media/let-us-out.mp4",
+  "posterSource": "media/let-us-out.mp4",
+  "posterTimeSec": 57.5,
+  "fallbackPosterTimeSec": 57.5,
+  "posterTitle": [
+    "Let us",
+    "out"
+  ],
+  "posterCrop": {
+    "zoom": 2,
+    "x": 0.48,
+    "y": 1
+  },
+  "texts": {
+    "en": {
+      "title": "Let Us Out",
+      "meta": "Trailer · Horror · 1 min · HD · In English, English subtitles in the picture",
+      "episode": "Trailer",
+      "synopsis": "\"Every house keeps something.\" A woman in an old house meets its strange residents. They warn her not to scream, because they hear the living, and say that to get out she will need someone who never left. A man who drowned in a dry house, a door they say they are holding, and three words carved into the wood. A horror trailer."
+    },
+    "ro": {
+      "title": "Let Us Out",
+      "meta": "Trailer · Horror · 1 min · HD · În engleză, cu subtitrări în engleză în imagine",
+      "episode": "Trailer",
+      "synopsis": "„Fiecare casă păstrează ceva.” O femeie, într-o casă veche, îi întâlnește pe locatarii ei ciudați. Aceștia o avertizează să nu țipe, pentru că îi aud pe cei vii, și îi spun că, pentru a ieși, va avea nevoie de cineva care n-a plecat niciodată. Un bărbat înecat într-o casă uscată, o ușă pe care spun că o țin ei și trei cuvinte zgâriate în lemn. Un trailer horror."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "serial-studio",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.3",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,green \"tsx watch apps/server/src/index.ts\" \"pnpm --filter @serial/web dev\"",
+    "build": "pnpm -r --if-present build",
+    "start": "NODE_ENV=production tsx apps/server/src/index.ts",
+    "test": "vitest run --coverage",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r typecheck",
+    "preflight": "tsx scripts/preflight.ts",
+    "library:import": "tsx scripts/import-library.ts",
+    "tunnel": "cloudflared tunnel --url http://localhost:3000"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@vitest/coverage-v8": "^5.1.2",
+    "concurrently": "^10.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

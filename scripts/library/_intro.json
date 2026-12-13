@@ -1,0 +1,9 @@
+{
+  "slug": "_intro",
+  "kind": "intro",
+  "source": "media/aikonic-intro.mp4",
+  "texts": {
+    "en": { "title": "AIKONIC intro", "meta": "Intro · 24 s", "episode": "Intro", "synopsis": "Plays before every film." },
+    "ro": { "title": "Intro AIKONIC", "meta": "Introducere · 24 s", "episode": "Introducere", "synopsis": "Rulează înaintea fiecărui film." }
+  }
+}

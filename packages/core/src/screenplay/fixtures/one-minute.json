@@ -1,0 +1,150 @@
+{
+  "title": "Episod demonstrativ",
+  "logline": "O vatmană descoperă că ultimul tramvai al nopții duce pasagerii într-un oraș care nu mai există.",
+  "styleBible": {
+    "palette": "albastru-petrol, chihlimbar, negru adânc",
+    "lenses": "35mm, profunzime mică de câmp",
+    "lighting": "lumină practică de felinare, contrast ridicat",
+    "rules": [
+      "aceeași uniformă albastră pentru Ana în toate cadrele",
+      "ploaie fină în toate exterioarele"
+    ]
+  },
+  "characters": [
+    {
+      "id": "ana",
+      "name": "Ana",
+      "visualDescription": "femeie de 40 de ani, păr scurt grizonat, uniformă albastră de vatman"
+    },
+    {
+      "id": "mihai",
+      "name": "Mihai",
+      "visualDescription": "bărbat de 70 de ani, palton gri, pălărie veche"
+    }
+  ],
+  "chunks": [
+    {
+      "idx": 0,
+      "act": "Hook",
+      "shots": [
+        {
+          "id": "c0s1",
+          "kind": "silent",
+          "durationSec": 8,
+          "sceneLocation": "depou de tramvaie, noaptea",
+          "characters": [],
+          "startFramePrompt": "Depou de tramvaie pustiu noaptea, ploaie fină, felinare chihlimbar, un singur tramvai vechi luminat",
+          "videoMotionPrompt": "Cameră fixă, ploaia cade, luminile tramvaiului pâlpâie o dată",
+          "musicCue": {
+            "mood": "misterios",
+            "intensity": 0.3
+          }
+        },
+        {
+          "id": "c0s2",
+          "kind": "narration",
+          "durationSec": 8,
+          "sceneLocation": "cabina tramvaiului",
+          "characters": [
+            "ana"
+          ],
+          "startFramePrompt": "Ana în cabina tramvaiului, mâinile pe manetă, privește drumul ud prin parbriz",
+          "videoMotionPrompt": "Împingere lentă spre Ana, ștergătoarele se mișcă ritmic",
+          "narration": "În fiecare noapte, la ora unu, Ana pornea ultimul tramvai spre capăt de linie."
+        },
+        {
+          "id": "c0s3",
+          "kind": "dialogue",
+          "durationSec": 6,
+          "sceneLocation": "cabina tramvaiului",
+          "characters": [
+            "ana"
+          ],
+          "startFramePrompt": "Prim-plan Ana, fața spre cameră, gura neutră, lumină chihlimbar laterală",
+          "videoMotionPrompt": "Cameră fixă, Ana vorbește spre cameră, mișcare naturală a capului",
+          "dialogue": [
+            {
+              "characterId": "ana",
+              "line": "Ultima cursă. Urcați, vă rog.",
+              "tone": "obosit",
+              "offsetSec": 0
+            }
+          ]
+        },
+        {
+          "id": "c0s4",
+          "kind": "dialogue",
+          "durationSec": 8,
+          "sceneLocation": "interiorul tramvaiului",
+          "characters": [
+            "mihai"
+          ],
+          "startFramePrompt": "Plan mediu-apropiat Mihai, așezat, fața spre cameră, gura neutră",
+          "videoMotionPrompt": "Cameră fixă, Mihai vorbește spre cameră, zâmbet ușor",
+          "dialogue": [
+            {
+              "characterId": "mihai",
+              "line": "Știu unde merge tramvaiul ăsta. Am așteptat patruzeci de ani să-l prind din nou.",
+              "tone": "calm",
+              "offsetSec": 0
+            }
+          ],
+          "mockFail": true
+        },
+        {
+          "id": "c0s5",
+          "kind": "silent",
+          "durationSec": 8,
+          "sceneLocation": "stradă, noaptea",
+          "characters": [],
+          "startFramePrompt": "Tramvaiul trece pe o stradă goală, clădiri vechi fără lumini, ploaie",
+          "videoMotionPrompt": "Panoramare lentă care urmărește tramvaiul",
+          "sfxCue": "scrâșnet de roți pe șine"
+        },
+        {
+          "id": "c0s6",
+          "kind": "dialogue",
+          "durationSec": 8,
+          "sceneLocation": "cabina tramvaiului",
+          "characters": [
+            "ana"
+          ],
+          "startFramePrompt": "Prim-plan Ana, trei sferturi spre cameră, gura neutră, reflexii de neon",
+          "videoMotionPrompt": "Cameră fixă, Ana vorbește spre cameră, îngrijorată",
+          "dialogue": [
+            {
+              "characterId": "ana",
+              "line": "Stația asta nu e pe hartă. Nu am mai văzut-o niciodată.",
+              "tone": "neliniștit",
+              "offsetSec": 0
+            }
+          ]
+        },
+        {
+          "id": "c0s7",
+          "kind": "narration",
+          "durationSec": 6,
+          "sceneLocation": "stație veche",
+          "characters": [],
+          "startFramePrompt": "Stație de tramvai veche cu felinare cu gaz, oameni în haine de altă epocă așteaptă",
+          "videoMotionPrompt": "Travling lent de-a lungul peronului",
+          "narration": "Pe peron așteptau oameni din alt timp."
+        },
+        {
+          "id": "c0s8",
+          "kind": "silent",
+          "durationSec": 8,
+          "sceneLocation": "stradă, noaptea",
+          "characters": [],
+          "startFramePrompt": "Tramvaiul dispare în ceață la capătul străzii, luminile se sting una câte una",
+          "videoMotionPrompt": "Cameră fixă, tramvaiul se îndepărtează în ceață",
+          "musicCue": {
+            "mood": "suspans",
+            "intensity": 0.6,
+            "transition": "crescendo"
+          }
+        }
+      ]
+    }
+  ]
+}

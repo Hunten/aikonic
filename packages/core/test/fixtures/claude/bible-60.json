@@ -1,0 +1,50 @@
+{
+  "type": "result",
+  "subtype": "success",
+  "is_error": false,
+  "duration_ms": 21000,
+  "num_turns": 1,
+  "result": "",
+  "session_id": "00000000-0000-0000-0000-000000000000",
+  "total_cost_usd": 0.1,
+  "usage": {
+    "input_tokens": 9,
+    "cache_creation_input_tokens": 6464,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 1500
+  },
+  "structured_output": {
+    "declined": false,
+    "crisis": false,
+    "message": "",
+    "title": "Episod de test",
+    "logline": "O vatmană descoperă că ultimul tramvai al nopții duce pasagerii într-un oraș care nu mai există.",
+    "skeletonId": "",
+    "styleBible": {
+      "palette": "albastru-petrol, chihlimbar, negru adânc",
+      "lenses": "35mm, profunzime mică de câmp",
+      "lighting": "lumină practică de felinare, contrast ridicat",
+      "rules": [
+        "aceeași uniformă albastră pentru Ana în toate cadrele",
+        "ploaie fină în toate exterioarele"
+      ]
+    },
+    "characters": [
+      {
+        "name": "Ana",
+        "visualDescription": "femeie de 40 de ani, păr scurt grizonat, uniformă albastră de vatman"
+      },
+      {
+        "name": "Mihai",
+        "visualDescription": "bărbat de 70 de ani, palton gri, pălărie veche"
+      }
+    ],
+    "outline": [
+      {
+        "act": "Hook",
+        "summary": "Part Hook",
+        "targetSec": 60
+      }
+    ]
+  }
+}

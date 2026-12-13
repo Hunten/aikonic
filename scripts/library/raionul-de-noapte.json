@@ -1,0 +1,23 @@
+{
+  "slug": "raionul-de-noapte",
+  "kind": "trailer",
+  "source": "media/raionul-de-noapte.mp4",
+  "posterSource": "media/raionul-de-noapte.mp4",
+  "posterTimeSec": 57.5,
+  "fallbackPosterTimeSec": 53.0,
+  "posterTitle": ["Raionul", "de noapte"],
+  "texts": {
+    "en": {
+      "title": "Raionul de noapte",
+      "meta": "Trailer · Comedy, mockumentary · 1 min · HD · In Romanian, Romanian subtitles in the picture",
+      "episode": "Episode 1: Tura de zi (The Day Shift)",
+      "synopsis": "Vlad has worked the night shift at the Piața Mare supermarket for five years. When a colleague falls ill, he is moved to days: sunlight at the doors, an over-friendly new colleague, and three pallets of garlic to receive. A mockumentary comedy."
+    },
+    "ro": {
+      "title": "Raionul de noapte",
+      "meta": "Trailer · Comedie, mockumentar · 1 min · HD · În română, cu subtitrări în imagine",
+      "episode": "Episodul 1: Tura de zi",
+      "synopsis": "Vlad lucrează de cinci ani la supermarketul Piața Mare, exclusiv noaptea. Când un coleg se îmbolnăvește, e mutat pe tura de zi: soare la intrare, un coleg nou mult prea prietenos și trei paleți de usturoi de recepționat. O comedie mockumentar."
+    }
+  }
+}

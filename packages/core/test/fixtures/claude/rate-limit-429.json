@@ -1,0 +1,14 @@
+{
+  "type": "result",
+  "subtype": "success",
+  "is_error": true,
+  "api_error_status": 429,
+  "duration_ms": 400,
+  "result": "API Error: 429 {\"type\":\"error\",\"error\":{\"type\":\"rate_limit_error\",\"message\":\"Rate limited\"}}",
+  "usage": {
+    "input_tokens": 9,
+    "cache_creation_input_tokens": 2464,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 0
+  }
+}

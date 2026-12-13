@@ -1,0 +1,2 @@
+Anton, Inter and Oswald are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Anton: (c) The Anton Project Authors. Inter: (c) The Inter Project Authors. Oswald: (c) The Oswald Project Authors.

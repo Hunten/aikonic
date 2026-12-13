@@ -1,0 +1,142 @@
+{
+  "duration_api_ms": 27827,
+  "stop_reason": "tool_use",
+  "session_id": "00000000-0000-4000-8000-000000000000",
+  "total_cost_usd": 0,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6163,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 2515,
+    "output_tokens_details": {
+      "thinking_tokens": 684
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6163,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2515,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 6163,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6163
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2515,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 6163,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 684,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 6163,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"declined\":false,\"crisis\":false,\"message\":\"\",\"title\":\"Nu clipi, Ionel\",\"logline\":\"În ultima lui tură înainte de pensie, un paznic de noapte își ține ochii deschiși cu orice preț ca să prindă statuile care se mută. Când în sfârșit clipește, află că ele pregăteau ceva doar pentru el.\",\"skeletonId\":\"\",\"styleBible\":{\"palette\":\"Cool moonlit marble whites and slate blues in the gallery, cut by the warm amber of the guard's flashlight and desk lamp; deep museum greens on the walls; one hot accent: a small red-and-gold paper party hat\",\"lenses\":\"35mm film look, 16:9; 32mm and 40mm spherical primes for the gallery wides, 85mm for tight eye close-ups; shallow depth of field, gentle grain, slight halation on practical lights\",\"lighting\":\"Night museum: soft blue moonlight through tall arched windows, low green emergency exit glow, warm hard flashlight beam and a small brass desk lamp as the only warm sources; marble statues rim-lit cool\",\"rules\":[\"The statues never move on camera: every change of position happens only across a cut or a blink, and they are always frozen in their poses when seen\",\"The guard's flashlight is always in his right hand, beam warm amber; his worn brass wristwatch is always visible on his left wrist\",\"Gallery layout stays constant: tall arched window on the left, guard's small wooden desk with brass lamp and thermos on the right, checkerboard marble floor\",\"The red-and-gold paper party hat first appears only in the final beat\"]},\"characters\":[{\"name\":\"Ionel Moraru (c1)\",\"visualDescription\":\"Romanian man, 64, round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes; navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and a sagging black tie; worn brass wristwatch on his left wrist; holds a chunky black flashlight in his right hand\"},{\"name\":\"Atletul (c2)\",\"visualDescription\":\"Life-size white marble statue of a muscular young athlete with curly carved hair, a blank serene face and a chipped nose, wearing a carved knee-length tunic, one arm raised mid-gesture; stands on a low square grey stone plinth that it carries with it wherever it moves; never speaks\"},{\"name\":\"Bustul Filozofului (c3)\",\"visualDescription\":\"White marble bust of an old bearded philosopher with a long curly carved beard, deep-set blank eyes, furrowed stern brow and a small crack across his left cheek, on a tall narrow black wooden pedestal with a small brass plaque; never speaks\"}],\"outline\":[{\"act\":\"Ultima tură\",\"summary\":\"HOOK (0-15s): Moonlit gallery. Ionel sits on a folding chair dead-centre, eyes forced wide, tears running, staring down the marble Athlete. He squeezes eye drops into one eye — a forced blink — and the Athlete is suddenly a metre closer, arm now pointing at his desk. Ionel, deadly serious, to himself: \\\"Treizeci de ani n-am prins nimic. În seara asta, da.\\\" Second blink (a yawn he fights and loses): the Athlete is at his desk, the philosopher's bust has migrated next to it. Pattern established: every blink, they advance toward his corner. TURN (15-40s): His left-wrist watch beeps 00:00; he glances at a small desk calendar circled in red — 'ULTIMA TURĂ' — and at his phone: no messages. A tiny sag of the moustache. He rubs his eyes, refuses to blink again, props himself up with the thermos, and declares to the statues: \\\"Dacă vreți ceva, mișcați-vă în fața mea.\\\" Silence; they stay frozen. Then the break of the rule of three: he sneezes — a huge, unavoidable blink. Hard cut: the Athlete holds a small cake with a single lit candle right in front of his face, the bust leaning in beside it, a card on the desk scrawled in clumsy chisel letters: 'MULȚUMIM, IONEL.' BUTTON (40-60s): Ionel stares, eyes brimming — not from staring now. He finally, deliberately closes his eyes, smiles, and blows out the candle. Eyes open: every statue is back on its plinth across the gallery as if nothing happened — but the cake sits on his desk, a red-and-gold paper party hat is on his own head, and an identical tiny hat sits crooked on the philosopher's marble head. Ionel picks up his flashlight, sweeps the room, and for the first time in thirty years, blinks slowly on purpose. Final image mirrors the opening: guard and statues facing off — now in peace.\",\"targetSec\":60}]}",
+  "structured_output": {
+    "declined": false,
+    "crisis": false,
+    "message": "",
+    "title": "Nu clipi, Ionel",
+    "logline": "În ultima lui tură înainte de pensie, un paznic de noapte își ține ochii deschiși cu orice preț ca să prindă statuile care se mută. Când în sfârșit clipește, află că ele pregăteau ceva doar pentru el.",
+    "skeletonId": "",
+    "styleBible": {
+      "palette": "Cool moonlit marble whites and slate blues in the gallery, cut by the warm amber of the guard's flashlight and desk lamp; deep museum greens on the walls; one hot accent: a small red-and-gold paper party hat",
+      "lenses": "35mm film look, 16:9; 32mm and 40mm spherical primes for the gallery wides, 85mm for tight eye close-ups; shallow depth of field, gentle grain, slight halation on practical lights",
+      "lighting": "Night museum: soft blue moonlight through tall arched windows, low green emergency exit glow, warm hard flashlight beam and a small brass desk lamp as the only warm sources; marble statues rim-lit cool",
+      "rules": [
+        "The statues never move on camera: every change of position happens only across a cut or a blink, and they are always frozen in their poses when seen",
+        "The guard's flashlight is always in his right hand, beam warm amber; his worn brass wristwatch is always visible on his left wrist",
+        "Gallery layout stays constant: tall arched window on the left, guard's small wooden desk with brass lamp and thermos on the right, checkerboard marble floor",
+        "The red-and-gold paper party hat first appears only in the final beat"
+      ]
+    },
+    "characters": [
+      {
+        "name": "Ionel Moraru (c1)",
+        "visualDescription": "Romanian man, 64, round tired face, heavy grey eyebrows, droopy grey walrus moustache, bald crown with a horseshoe of short grey hair, bloodshot watery eyes; navy-blue security guard uniform a size too big with a faded embroidered 'PAZĂ' patch and a sagging black tie; worn brass wristwatch on his left wrist; holds a chunky black flashlight in his right hand"
+      },
+      {
+        "name": "Atletul (c2)",
+        "visualDescription": "Life-size white marble statue of a muscular young athlete with curly carved hair, a blank serene face and a chipped nose, wearing a carved knee-length tunic, one arm raised mid-gesture; stands on a low square grey stone plinth that it carries with it wherever it moves; never speaks"
+      },
+      {
+        "name": "Bustul Filozofului (c3)",
+        "visualDescription": "White marble bust of an old bearded philosopher with a long curly carved beard, deep-set blank eyes, furrowed stern brow and a small crack across his left cheek, on a tall narrow black wooden pedestal with a small brass plaque; never speaks"
+      }
+    ],
+    "outline": [
+      {
+        "act": "Ultima tură",
+        "summary": "HOOK (0-15s): Moonlit gallery. Ionel sits on a folding chair dead-centre, eyes forced wide, tears running, staring down the marble Athlete. He squeezes eye drops into one eye — a forced blink — and the Athlete is suddenly a metre closer, arm now pointing at his desk. Ionel, deadly serious, to himself: \"Treizeci de ani n-am prins nimic. În seara asta, da.\" Second blink (a yawn he fights and loses): the Athlete is at his desk, the philosopher's bust has migrated next to it. Pattern established: every blink, they advance toward his corner. TURN (15-40s): His left-wrist watch beeps 00:00; he glances at a small desk calendar circled in red — 'ULTIMA TURĂ' — and at his phone: no messages. A tiny sag of the moustache. He rubs his eyes, refuses to blink again, props himself up with the thermos, and declares to the statues: \"Dacă vreți ceva, mișcați-vă în fața mea.\" Silence; they stay frozen. Then the break of the rule of three: he sneezes — a huge, unavoidable blink. Hard cut: the Athlete holds a small cake with a single lit candle right in front of his face, the bust leaning in beside it, a card on the desk scrawled in clumsy chisel letters: 'MULȚUMIM, IONEL.' BUTTON (40-60s): Ionel stares, eyes brimming — not from staring now. He finally, deliberately closes his eyes, smiles, and blows out the candle. Eyes open: every statue is back on its plinth across the gallery as if nothing happened — but the cake sits on his desk, a red-and-gold paper party hat is on his own head, and an identical tiny hat sits crooked on the philosopher's marble head. Ionel picks up his flashlight, sweeps the room, and for the first time in thirty years, blinks slowly on purpose. Final image mirrors the opening: guard and statues facing off — now in peace.",
+        "targetSec": 60
+      }
+    ]
+  },
+  "ttft_ms": 9012,
+  "type": "result",
+  "duration_ms": 28051,
+  "uuid": "00000000-0000-4000-8000-000000000000",
+  "ttft_stream_ms": 753,
+  "time_to_request_ms": 222,
+  "first_content_frame_ms": 753,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2099-01-01T00:00:00.000Z"
+}
