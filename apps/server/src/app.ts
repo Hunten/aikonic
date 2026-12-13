@@ -8,7 +8,7 @@ import type { Env } from '@serial/core/env';
 import type { MediaKit } from '@serial/core/media/ffmpeg';
 import type { CommandRunner } from '@serial/core/health/checks';
 import type { Runner } from '@serial/core/runner/runner';
-import { ADMIN_LIMITS, checkHost, checkMutation, isAdmin, isAuthenticated, LoginLimiter, revokeAdminSessionsOnPasswordChange } from './http/auth';
+import { ADMIN_LIMITS, checkHost, checkMutation, isAdmin, isAuthenticated, openSiteSession, LoginLimiter, revokeAdminSessionsOnPasswordChange } from './http/auth';
 import { HttpError, registerErrorHandler } from './http/errors';
 import { registerAdminRoutes } from './http/routes/admin';
 import { registerAuthRoutes } from './http/routes/auth';
@@ -121,7 +121,7 @@ export async function buildApp(deps: AppDeps): Promise<{ app: FastifyInstance; h
 
   // Deny by default: every matched route needs the mutation checks and a session unless its pattern is public.
   // Unmatched requests have no route pattern and go to the not-found handler (404 JSON or the SPA shell).
-  app.addHook('onRequest', async (req) => {
+  app.addHook('onRequest', async (req, reply) => {
     const pattern = req.routeOptions.url;
     if (pattern === undefined) return;
     checkMutation(req);
@@ -131,7 +131,10 @@ export async function buildApp(deps: AppDeps): Promise<{ app: FastifyInstance; h
       if (!isAdmin(req, deps.db)) throw new HttpError(401, 'admin_required', 'Admin password required.');
       return;
     }
-    if (!isAuthenticated(req, deps.db)) throw new HttpError(401, 'unauthorized', 'Sign-in required.');
+    if (!isAuthenticated(req, deps.db)) {
+      if (deps.env.SITE_PASSWORD_REQUIRED) throw new HttpError(401, 'unauthorized', 'Sign-in required.');
+      openSiteSession(deps.env, deps.db, req, reply);
+    }
   });
 
   app.addHook('preClose', async () => hub.closeAll());

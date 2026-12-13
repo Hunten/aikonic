@@ -55,7 +55,7 @@ export const ro: Record<keyof typeof en, string> = {
 
   // notă de confidențialitate (publică, scurtă; nu e consultanță juridică)
   'privacy.title': 'Confidențialitate',
-  'privacy.lead': 'AIKONIC este un demo privat. Ai fost invitat de persoana care ți-a dat linkul și parola.',
+  'privacy.lead': 'AIKONIC este un demo. Oricine are linkul îl poate folosi, fără cont.',
   'privacy.ideaH': 'Ce scrii',
   'privacy.idea':
     'Ideea pe care o scrii pentru un film este trimisă la Anthropic (Claude) pentru a scrie scenariul. Când generarea reală e pornită, scenele și replicile sunt trimise și la Magnific, ca instrucțiuni (imagine, video, voce și efecte sonore, făcute acolo cu Google Nano Banana, Google Veo și ElevenLabs). Te rugăm să nu scrii date personale despre tine sau despre altcineva.',
@@ -63,7 +63,7 @@ export const ro: Record<keyof typeof en, string> = {
   'privacy.fiction': 'Episoadele sunt ficțiune generată de AI. Orice asemănare cu persoane sau întâmplări reale nu este intenționată.',
   'privacy.cookiesH': 'Cookie-uri și urmărire',
   'privacy.cookies':
-    'Un singur cookie esențial de autentificare te ține conectat (cel mult 7 zile sau până ieși). Limba aleasă e păstrată în propriul tău browser. Nu există urmărire, statistici de trafic sau reclame.',
+    'Un singur cookie esențial de sesiune (cel mult 7 zile) ține minte browserul tău, pentru limitele de generare. Limba aleasă e păstrată în propriul tău browser. Nu există urmărire, statistici de trafic sau reclame.',
   'privacy.keptH': 'Ce păstrează demo-ul',
   'privacy.kept':
     'Episoadele făcute aici (idee, scenariu, imagini, sunet) până sunt șterse; o evidență a momentelor în care fiecare browser conectat a pornit un film, păstrată două zile, pentru limitele de utilizare; și, pentru securitate, un jurnal al serverului, pe calculatorul care rulează demo-ul, cu adresa de rețea (IP) și adresa cerută pentru fiecare cerere. Jurnalul serverului nu se șterge automat.',
@@ -329,7 +329,7 @@ export const ro: Record<keyof typeof en, string> = {
   // player (Phase 3)
   'episode.notPlayable': 'Redarea pornește imediat ce primul cadru este gata.',
   // waiting texts on the watch page (owner correction 2026-12-12: cost approval never strands a film)
-  'wait.queued': 'La rând: se face întâi alt film. Acesta pornește singur după el.',
+  'wait.queued': 'La rând: filmul pornește automat.',
   'wait.scripting': 'Se scrie scenariul. Redarea pornește când sunt gata primele scene.',
   'wait.approval': 'Așteaptă aprobarea înainte să înceapă producția. Dacă nu e aprobat la timp, se oprește singur și eliberează rândul.',
   'wait.cancel': 'Anulează filmul',
@@ -410,13 +410,13 @@ export const ro: Record<keyof typeof en, string> = {
   'share.button': 'Distribuie',
   'share.label': 'Distribuie acest film',
   'share.title': 'Vezi „{title}” pe AIKONIC',
-  'share.copied': 'Link copiat. Cine îl primește are nevoie de parola site-ului ca să vadă filmul.',
-  'share.manual': 'Copiază acest link. Cine îl primește are nevoie de parola site-ului ca să vadă filmul.',
+  'share.copied': 'Link copiat.',
+  'share.manual': 'Copiază acest link.',
   'share.linkLabel': 'Linkul acestui film',
-  'share.note': 'Deschide acest film pe AIKONIC. Pentru vizionare e nevoie de parola site-ului.',
+  'share.note': 'Deschide acest film pe AIKONIC.',
   'share.close': 'Închide',
   'watch.adFiller': 'Cât timp se face filmul tău',
-  'error.generation_disabled': 'Acum nu se pot porni filme noi. Încearcă din nou mai târziu.',
+  'error.generation_disabled': 'Momentan nu se pot genera filme. Încearcă din nou mai târziu.',
   'lobby.film': 'Film',
   'watch.ownMeta': '{genre} · {length} · {aspect}',
   'more.title': 'Mai multe de văzut',

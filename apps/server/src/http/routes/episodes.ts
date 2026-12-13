@@ -139,7 +139,9 @@ export function registerEpisodeRoutes(
 
   app.post('/api/episodes', async (req, reply) => {
     // The generation switch comes first: nothing is parsed, counted, created or woken while it is off.
-    if (!env.GENERATION_ENABLED) throw new HttpError(503, 'generation_disabled', 'New films are not open yet.');
+    // Also while the admin has the runner paused (owner requirement 2026-12-13): a request made then is refused, so
+    // nothing piles up in the queue to be generated on resume.
+    if (!env.GENERATION_ENABLED || runner.isPaused) throw new HttpError(503, 'generation_disabled', 'New films are not open yet.');
     const parsed = BriefSchema.safeParse(req.body);
     if (!parsed.success) {
       const msg = parsed.error.issues.map((i) => `${i.path.join('.') || 'brief'}: ${i.message}`).join('; ');

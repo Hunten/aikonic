@@ -193,8 +193,9 @@ export function cookieSecure(env: Env, req: FastifyRequest): boolean {
   return req.protocol === 'https';
 }
 
-export function setSessionCookie(env: Env, db: Db, req: FastifyRequest, reply: FastifyReply): void {
-  reply.setCookie(SESSION_COOKIE, newSessionValue(Date.now(), sessionsValidAfter(db)), {
+export function setSessionCookie(env: Env, db: Db, req: FastifyRequest, reply: FastifyReply): string {
+  const value = newSessionValue(Date.now(), sessionsValidAfter(db));
+  reply.setCookie(SESSION_COOKIE, value, {
     signed: true,
     httpOnly: true,
     sameSite: 'lax',
@@ -202,6 +203,15 @@ export function setSessionCookie(env: Env, db: Db, req: FastifyRequest, reply: F
     path: '/',
     maxAge: SESSION_MAX_AGE_SEC,
   });
+  return value;
+}
+
+/**
+ * Open site (SITE_PASSWORD_REQUIRED=false): a visitor without a session gets an anonymous one, also visible to the
+ * current request, so creation limits and cancel tokens keep working per browser.
+ */
+export function openSiteSession(env: Env, db: Db, req: FastifyRequest, reply: FastifyReply): void {
+  req.cookies[SESSION_COOKIE] = reply.signCookie(setSessionCookie(env, db, req, reply));
 }
 
 export function clearSessionCookie(env: Env, req: FastifyRequest, reply: FastifyReply): void {

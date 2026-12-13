@@ -9,9 +9,6 @@ This repository is a snapshot of the project for showing how it works. It is **n
 no API keys, accounts, passwords or user data are included, and you need your own subscriptions for real
 generation.
 
-> The live site is open: no account and no password, except for the owner's admin area. The code in this snapshot
-> predates that change and still has a shared-password login for visitors.
-
 ## Watch
 
 All videos here were generated with AI. All characters and stories are fictional.
@@ -40,7 +37,7 @@ Classic streaming offers a fixed catalogue. AIKONIC makes the film for the viewe
 ## The viewer's journey
 
 1. **Open access.** No account and no password: whoever has the link can watch and, while generation is on,
-   create films.
+   create films. (`SITE_PASSWORD_REQUIRED=true` puts the whole site behind a shared password instead.)
 2. **Home.** An idea box. "Surprise me" asks Claude for a fresh, original idea if the visitor has none.
 3. **Wizard** (`/new`), four steps:
    - idea

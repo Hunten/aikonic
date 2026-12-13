@@ -48,4 +48,18 @@ describe('generation switch', () => {
     expect(quota).toMatchObject({ generationEnabled: true, allowed: true });
     expect((await h.app.inject({ method: 'GET', url: '/api/config', headers: { cookie } })).json().generationEnabled).toBe(true);
   });
+
+  it('runner paused by the admin: refused, nothing queued; accepted again after resume', async () => {
+    h = await harness({}, { startRunner: false });
+    const cookie = await login(h.app);
+    const post = () => h!.app.inject({ method: 'POST', url: '/api/episodes', headers: { ...JSON_HEADERS, cookie }, payload: brief });
+    h.db.run("INSERT OR REPLACE INTO settings (key, value) VALUES ('runner_paused', '1')");
+    const res = await post();
+    expect(res.statusCode).toBe(503);
+    expect(res.json().error.code).toBe('generation_disabled');
+    expect(count('episodes')).toBe(0);
+    expect(count('episode_creations')).toBe(0);
+    h.db.run("UPDATE settings SET value = '0' WHERE key = 'runner_paused'");
+    expect((await post()).statusCode).toBe(201);
+  });
 });

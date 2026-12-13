@@ -8,6 +8,7 @@ import { loginState } from './lib/deepLink';
 import { I18nProvider, useT } from './lib/i18n';
 import { HomePage } from './pages/Home';
 import { LobbyPage } from './pages/Lobby';
+import { setOpenSite } from './lib/openSite';
 import { LoginPage } from './pages/Login';
 import { PrivacyPage } from './pages/Privacy';
 import { WatchPage } from './pages/Watch';
@@ -110,8 +111,11 @@ function RequireAuth() {
       if (window.location.pathname === '/login') return;
       navigate('/login', { replace: true, state: loginState(window.location.pathname, window.location.search) });
     });
-    api('GET', '/auth/me')
-      .then(() => setState('ok'))
+    api<{ open?: boolean }>('GET', '/auth/me')
+      .then((r) => {
+        setOpenSite(Boolean(r.open));
+        setState('ok');
+      })
       .catch(() => setState('no'));
   }, [navigate]);
   if (state === 'checking') return <p className="p-8 muted">{t('common.checkingSession')}</p>;

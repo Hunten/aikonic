@@ -69,6 +69,8 @@ export const envSchema = z
      * When false, POST /api/episodes is refused with `generation_disabled` before anything runs.
      */
     GENERATION_ENABLED: bool.default(true),
+    // false = the site is open to anyone (owner decision 2026-12-13); only /admin asks for a password.
+    SITE_PASSWORD_REQUIRED: bool.default(true),
 
     PROVIDER_MODE: z.enum(PROVIDER_MODES).default('mock'),
     LLM_PROVIDER: llmProvider.default('claude-cli'),

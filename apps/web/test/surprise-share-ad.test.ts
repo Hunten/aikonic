@@ -73,14 +73,15 @@ describe('share (web)', () => {
     expect(await shareLink(bad, data)).toBe('manual');
     expect(await shareLink({}, data)).toBe('manual');
   });
-  it('share UI: no download anywhere, the password note in EN and RO, inside the player box', () => {
+  it('share UI: no download anywhere, no password note, inside the player box', () => {
     const p = src('components/WatchPlayer.tsx');
     expect(p).not.toMatch(/download/i);
     expect(p).toContain('wp-share-panel');
-    expect(en['share.copied']).toMatch(/password/);
-    expect(ro['share.copied']).toMatch(/parola/);
-    expect(en['share.note']).toMatch(/password/);
-    expect(ro['share.note']).toMatch(/parola/);
+    // The site is open (owner decision 2026-12-13): the share texts promise no password.
+    for (const k of ['share.copied', 'share.manual', 'share.note'] as const) {
+      expect(en[k]).not.toMatch(/password/);
+      expect(ro[k]).not.toMatch(/parola/);
+    }
     expect(ro['share.button']).toBe('Distribuie');
   });
 });

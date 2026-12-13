@@ -1,3 +1,4 @@
+import { isOpenSite } from '../lib/openSite';
 import { forwardRef, Fragment, useEffect, useId, useRef, useState, type ButtonHTMLAttributes, type CSSProperties, type InputHTMLAttributes, type ReactNode, type SelectHTMLAttributes, type ComponentProps } from 'react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router';
 import { api } from '../lib/api';
@@ -406,7 +407,7 @@ export function Nav({ variant = 'app' }: { variant?: 'home' | 'app' | 'minimal' 
         ) : null}
         <div className="nav-foot">
           <LangToggle />
-          {full ? (
+          {full && !isOpenSite() ? (
             <button type="button" className="nav-signout" onClick={() => void signOut()}>
               <svg className="ic-sm" viewBox="0 0 24 24" aria-hidden="true">
                 <path d={SIGN_OUT_ICON} />

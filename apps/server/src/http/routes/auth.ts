@@ -59,7 +59,7 @@ export function registerAuthRoutes(
   app.get('/api/auth/me', async (req) => {
     // The onRequest hook already rejected unauthenticated requests; keep the check explicit anyway.
     if (!isAuthenticated(req, db)) throw new HttpError(401, 'unauthorized', 'Sign-in required.');
-    return { ok: true };
+    return env.SITE_PASSWORD_REQUIRED ? { ok: true } : { ok: true, open: true };
   });
 
   // ---------- admin (independent of the site session; the guard in app.ts enforces the admin session) ----------

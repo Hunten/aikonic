@@ -59,7 +59,7 @@ export const en = {
 
   // privacy notice (public, short; not legal advice)
   'privacy.title': 'Privacy',
-  'privacy.lead': 'AIKONIC is a private demo. You were invited by the person who gave you the link and the password.',
+  'privacy.lead': 'AIKONIC is a demo. Anyone with the link can use it, without an account.',
   'privacy.ideaH': 'What you type',
   'privacy.idea':
     'The idea you type for a film is sent to Anthropic (Claude) to write the screenplay. When real generation is on, the scenes and lines are also sent, as prompts, to Magnific (images, video, voices and sound effects, made there with Google Nano Banana, Google Veo and ElevenLabs). Please do not type personal information about yourself or anyone else.',
@@ -67,7 +67,7 @@ export const en = {
   'privacy.fiction': 'Episodes are AI-generated fiction. Any resemblance to real people or events is not intended.',
   'privacy.cookiesH': 'Cookies and tracking',
   'privacy.cookies':
-    'One essential sign-in cookie keeps you signed in (for up to 7 days, or until you sign out). Your language choice is kept in your own browser. There is no tracking, no analytics and no advertising.',
+    'One essential session cookie (at most 7 days) remembers your browser for the generation limits. Your language choice is kept in your own browser. There is no tracking, no traffic analytics and no advertising.',
   'privacy.keptH': 'What the demo keeps',
   'privacy.kept':
     'The episodes made here (idea, screenplay, pictures, sound) until they are deleted; a record of when each signed-in browser started a film, kept for two days, for the usage limits; and, for security, a server log on the computer that runs the demo with the network (IP) address and the requested address of every request. The server log is not automatically deleted.',
@@ -336,7 +336,7 @@ export const en = {
   // player (Phase 3)
   'episode.notPlayable': 'Playback starts as soon as the first shot is ready.',
   // waiting texts on the watch page (owner correction 2026-12-12: cost approval never strands a film)
-  'wait.queued': 'In line: another film is being made first. This one starts on its own after it.',
+  'wait.queued': 'In the queue: your film starts automatically.',
   'wait.scripting': 'Writing the screenplay. Playback starts once the first scenes are made.',
   'wait.approval': 'Waiting for approval before production starts. If it is not approved in time, it stops on its own and frees the line.',
   'wait.cancel': 'Cancel this film',
@@ -418,13 +418,13 @@ export const en = {
   'share.button': 'Share',
   'share.label': 'Share this film',
   'share.title': 'Watch “{title}” on AIKONIC',
-  'share.copied': 'Link copied. The person you send it to needs the site password to watch.',
-  'share.manual': 'Copy this link. The person you send it to needs the site password to watch.',
+  'share.copied': 'Link copied.',
+  'share.manual': 'Copy this link.',
   'share.linkLabel': 'Link to this film',
-  'share.note': 'Opens this film on AIKONIC. Watching needs the site password.',
+  'share.note': 'Open this film on AIKONIC.',
   'share.close': 'Close',
   'watch.adFiller': 'While your film is being made',
-  'error.generation_disabled': 'New films cannot be started right now. Please try again later.',
+  'error.generation_disabled': 'Films cannot be generated at the moment. Please try again later.',
   'lobby.film': 'Film',
   'watch.ownMeta': '{genre} · {length} · {aspect}',
   'more.title': 'More to watch',
